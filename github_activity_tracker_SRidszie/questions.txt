@@ -1,0 +1,6 @@
+1. How far back should we look for "recent contributions"? Last 30 days?
+2. Should forks count as repos the user "owns"?
+3. Do we need to handle GitHub pagination if the user has many events? How many pages?
+4. Should private repos be included if API returns them (though public API might not)?
+5. Output format: Is JSON okay or do you want CSV or table as well?
+6. Any specific event types we should prioritize? (PushEvent, PullRequestEvent, IssueCommentEvent, etc?)

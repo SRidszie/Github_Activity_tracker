@@ -1,0 +1,7 @@
+1. Paginated API calls: GitHub public API returns max 30 events per page, so paginated 5 pages (~500 events) to capture recent activity.
+2. Ownership check: Split repo name as "owner/repo" and compare owner with username (case-insensitive).
+3. Top 3 events: Used Python Counter to compute frequency.
+4. No authentication used since public API endpoints suffice for public repos.
+5. Output: JSON report suitable for dashboards. Includes username, timestamp, repo list, top 3 events per repo, ownership flag, and total events count.
+6. Edge cases: Handles empty events list gracefully.
+7. Dependencies: Only `requests` (lightweight) and Python stdlib.

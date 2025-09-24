@@ -1,0 +1,36 @@
+{
+    "username": "SRidszie",
+    "generated_at": "2025-09-24T19:00:00Z",
+    "repos": [
+        {
+            "repo": "SRidszie/project-alpha",
+            "top_3_events": [
+                "PushEvent",
+                "PullRequestEvent",
+                "IssueCommentEvent"
+            ],
+            "owned_by_user": true,
+            "total_events_count": 32
+        },
+        {
+            "repo": "octocat/Hello-World",
+            "top_3_events": [
+                "IssueCommentEvent",
+                "PullRequestEvent",
+                "WatchEvent"
+            ],
+            "owned_by_user": false,
+            "total_events_count": 18
+        },
+        {
+            "repo": "SRidszie/utils-library",
+            "top_3_events": [
+                "PushEvent",
+                "CreateEvent",
+                "PullRequestReviewEvent"
+            ],
+            "owned_by_user": true,
+            "total_events_count": 25
+        }
+    ]
+}
